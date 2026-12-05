@@ -1,3 +1,5 @@
+## 2.1.0 2026-12-05
+- Listo solo en Macros: con Ctrl+Shift+L, Fortnite se pone Listo cada vez que se vuelve al lobby, y Ctrl+Shift+K pulsa antes el botón de recompensas. Uso bajo tu propio riesgo: Epic prohíbe jugar AFK con programas que pulsan por ti.	Auto Ready in Macros: with Ctrl+Shift+L, Fortnite gets Ready each time you come back to the lobby, and Ctrl+Shift+K clicks the rewards button first. Use at your own risk: Epic forbids playing AFK with programs that click for you.
 ## 2.0.0 2026-11-27
 - Informe después de cada partida en Mis FPS: FPS, tirones, picos de ping y el programa que probablemente los causó.	A report after each match in My FPS: FPS, stutters, ping spikes and the program that likely caused them.
 - Marca de lag con una tecla en plena partida; el informe muestra qué pasaba en ese momento.	Mark a lag with a key mid-match; the report shows what was going on at that moment.

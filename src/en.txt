@@ -1776,3 +1776,8 @@ Abajo a la derecha	Bottom right
 Pulsa la combinación…	Press the combination…
 Sin atajo	No shortcut
 Combinación ocupada por otro programa.	Combination taken by another program.
+Listo solo (escuadras sin vos)	Auto Ready (squads without you)
+Con Fortnite abierto, pon el ratón sobre el botón Listo y pulsa Ctrl+Shift+L. Cada vez que vuelvas al lobby después de una partida, hace un clic ahí. Si sale la pantalla de recompensas, pon el ratón sobre su botón y pulsa Ctrl+Shift+K: se pulsa antes de Listo (elige un punto que no caiga sobre Listo). Ctrl+Shift+L otra vez lo apaga; al cerrar Fortnite se apaga solo.	With Fortnite open, put the mouse over the Ready button and press Ctrl+Shift+L. Each time you come back to the lobby after a match, it clicks there once. If the rewards screen shows up, put the mouse over its button and press Ctrl+Shift+K: it is clicked before Ready (pick a spot that is not over Ready). Ctrl+Shift+L again turns it off; closing Fortnite turns it off too.
+Epic prohíbe jugar AFK con programas que pulsan por ti: puede llevar a sanciones en la cuenta.	Epic forbids playing AFK with programs that click for you: it can lead to account penalties.
+Listo solo: prendido	Auto Ready: on
+Listo solo: apagado	Auto Ready: off

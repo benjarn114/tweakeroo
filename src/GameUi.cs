@@ -63,7 +63,7 @@ namespace Tablero
             Cs2Fps cs2Fps = new Cs2Fps(dir);
             // The match data engine (Tracker.cs) rides on this same check: it samples only while a game is open.
             Tracker.Start(dir);
-            w.Closed += (s, e) => { cs2Fps.Dispose(); Tracker.Stop(); };
+            w.Closed += (s, e) => { cs2Fps.Dispose(); Tracker.Stop(); AutoReady.Stop(); };
             // Listing processes takes a few ms each time: off the UI thread, which keeps drawing the background meanwhile.
             DispatcherTimer t = new DispatcherTimer { Interval = TimeSpan.FromSeconds(2) };
             t.Tick += async (s, e) =>

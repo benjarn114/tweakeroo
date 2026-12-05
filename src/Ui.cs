@@ -977,6 +977,9 @@ namespace Tablero
             t.Text = s; // "Apagadas" while the loop isn't running: nothing has been measured
 
             t.SetResourceReference(TextBlock.ForegroundProperty, on ? "On" : "Ink2");
+            TextBlock r = F<TextBlock>("ReadyState");
+            r.Text = L.T(AutoReady.On ? "Listo solo: prendido" : "Listo solo: apagado");
+            r.SetResourceReference(TextBlock.ForegroundProperty, AutoReady.On ? "On" : "Ink2");
         }
 
         // ---- My FPS ----

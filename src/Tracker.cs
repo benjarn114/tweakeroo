@@ -112,7 +112,13 @@ namespace Tablero
         // A new Prefs.MarkKey applies from the next game.
         static void MarkKey(bool on)
         {
-            if (ui != null) ui.BeginInvoke(new Action(() => { if (on) Hotkeys.Bind("marca", Prefs.Now.MarkKey, () => { Action m = Marked; if (Mark() && m != null) m(); }); else Hotkeys.Clear("marca"); }));
+            bool fn = on && playing == Game.Fortnite; // the AFK Ready clicker (AutoReady.cs) the same way, Fortnite only
+            if (ui != null) ui.BeginInvoke(new Action(() =>
+            {
+                if (on) Hotkeys.Bind("marca", Prefs.Now.MarkKey, () => { Action m = Marked; if (Mark() && m != null) m(); }); else Hotkeys.Clear("marca");
+                if (fn) { Hotkeys.Bind("listo", AutoReady.Key, AutoReady.Toggle); Hotkeys.Bind("recompensas", AutoReady.RewardKey, AutoReady.SaveReward); }
+                else { Hotkeys.Clear("listo"); Hotkeys.Clear("recompensas"); AutoReady.Stop(); }
+            }));
         }
         public static event Action Marked; // the shortcut marked a lag (Mark returned true); on the UI thread
 

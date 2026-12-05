@@ -942,6 +942,14 @@
               <CheckBox x:Name="MacroAccept" Style="{StaticResource Check}" Content="Acepto el riesgo" FontSize="15"/>
             </StackPanel>
           </Border>
+          <Border Background="{DynamicResource Card}" CornerRadius="18" Padding="18,14" Margin="0,0,0,16">
+            <StackPanel>
+              <TextBlock Text="Listo solo (escuadras sin vos)" FontSize="17" FontWeight="Bold"/>
+              <TextBlock Text="Con Fortnite abierto, pon el ratón sobre el botón Listo y pulsa Ctrl+Shift+L. Cada vez que vuelvas al lobby después de una partida, hace un clic ahí. Si sale la pantalla de recompensas, pon el ratón sobre su botón y pulsa Ctrl+Shift+K: se pulsa antes de Listo (elige un punto que no caiga sobre Listo). Ctrl+Shift+L otra vez lo apaga; al cerrar Fortnite se apaga solo." Foreground="{DynamicResource Ink2}" TextWrapping="Wrap" Margin="0,4,0,4"/>
+              <TextBlock Text="Epic prohíbe jugar AFK con programas que pulsan por ti: puede llevar a sanciones en la cuenta." Foreground="{DynamicResource Danger}" TextWrapping="Wrap" Margin="0,0,0,6"/>
+              <TextBlock x:Name="ReadyState" FontSize="15" FontWeight="SemiBold"/>
+            </StackPanel>
+          </Border>
           <StackPanel x:Name="MacroBody">
             <ItemsControl x:Name="MacroRows" Focusable="False">
               <ItemsControl.ItemTemplate>

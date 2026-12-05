@@ -779,6 +779,14 @@ namespace Tablero
                 // Closing heavy apps while playing: Heavy.cs
                 HeavyTest.Run();
                 OverlayTest.Run(); // Overlay.cs
+                // AFK Ready clicker (AutoReady.cs): once per lobby arrival, after the delay, never on start
+                {
+                    bool arm = false; int since = 0, d = AutoReady.Delay;
+                    Is(!AutoReady.Step(true, 5, ref arm, ref since) && !AutoReady.Step(true, 5 + d, ref arm, ref since), "listo: no clica al prender");
+                    Is(!AutoReady.Step(false, 100, ref arm, ref since) && arm, "listo: se arma en partida");
+                    Is(!AutoReady.Step(true, 200, ref arm, ref since) && !AutoReady.Step(true, 199 + d, ref arm, ref since), "listo: espera en el lobby");
+                    Is(AutoReady.Step(true, 200 + d, ref arm, ref since) && !AutoReady.Step(true, 300 + 2 * d, ref arm, ref since), "listo: un solo clic");
+                }
                 ReportText.Test(); // the after-match report texts: ReportUi.cs
 
                 // Crosshair codes (Crosshair.cs): Valorant and CS2, export, prefs line
